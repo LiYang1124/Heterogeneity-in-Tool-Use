@@ -1,0 +1,9 @@
+torch
+transformers
+peft
+accelerate
+bitsandbytes
+scikit-learn
+scipy
+numpy
+matplotlib

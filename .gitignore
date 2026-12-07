@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.jsonl
+*.log
+*.err
+adapters/
+*.safetensors
+*.bin
+.ipynb_checkpoints/
+.DS_Store
