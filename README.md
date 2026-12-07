@@ -47,6 +47,10 @@ Python 3.12 with:
 - numpy
 - matplotlib
 
+Exact versions used for the paper runs are pinned in `requirements.lock`
+(e.g. torch 2.5.1+cu121, transformers 5.17.0, peft 0.21.2); install with
+`pip install -r requirements.lock` to reproduce the original environment.
+
 Models used in the paper are open instruction-tuned checkpoints (e.g. the
 Qwen2.5 family, 0.5B–14B) loaded from local weights via `transformers` /
 `peft` (LoRA adapters). Most analysis scripts are pure-JSONL post-processing
