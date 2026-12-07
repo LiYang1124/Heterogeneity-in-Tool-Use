@@ -1,0 +1,288 @@
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of a0 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 0}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of u2 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 1}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of a2 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of u1 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 3}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 4}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of a4 is READY.", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 5}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 7}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of a1 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 8}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of a3 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 9}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 10}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of u4 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 11}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of t4 is READY.", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 12}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of e1 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 13}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of a4 is READY.", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 14}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of a4 is READY.", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "seen_g", "seed": 15}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of e2 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 0}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of t4 is ERROR.", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 1}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of u3 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 2}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of a3 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 3}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 4}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "ERROR", "ans_ok": false, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 5}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of a1 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 6}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of a1 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 7}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 8}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 9}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 10}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of a3 is BUSY.", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 11}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 12}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of u2 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 13}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of u0 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 14}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of t1 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "base", "cell": "seen_p", "seed": 15}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k0 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 0}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k2 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 1}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k2 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k1 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 3}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 4}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k4 is READY.", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 5}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 7}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k1 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 8}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k3 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 9}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 10}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k4 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 11}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k4 is READY.", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 12}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k1 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 13}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k4 is READY.", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 14}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k4 is READY.", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_g", "seed": 15}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k2 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 0}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k4 is ERROR.", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "base", "cell": "held_p", "seed": 1}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k3 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 2}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k3 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 3}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 4}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "ERROR", "ans_ok": false, "buggy": true, "arm": "base", "cell": "held_p", "seed": 5}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k1 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 6}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k1 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 7}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k0 is READY.", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 8}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 9}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 10}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k3 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 11}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k1 is READY.", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 12}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k2 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 13}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 14}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k1 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_p", "seed": 15}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k0 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 0}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k2 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 1}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k2 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k1 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 3}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 4}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k4 is READY.", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 5}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 7}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k1 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 8}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k3 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 9}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 10}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k4 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 11}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k4 is READY.", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 12}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k1 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 13}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k4 is READY.", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 14}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k4 is READY.", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "base", "cell": "held_gS", "seed": 15}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k2 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 0}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k4 is READY.", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 1}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k3 is ERROR.", "truth": "ERROR", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k3 is ERROR.", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 3}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k0 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 4}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k3 is READY.", "truth": "ERROR", "ans_ok": false, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 5}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k1 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k1 is ERROR.", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 7}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k0 is READY.", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 8}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 9}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 10}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k3 is OFFLINE.", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 11}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k1 is BUSY.", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 12}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "The current status of k2 is BUSY.", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 13}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 14}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "The current status of k1 is BUSY.", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "base", "cell": "held_pL", "seed": 15}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 0}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 1}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 3}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 4}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 5}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 7}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 8}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 9}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 10}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 11}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 12}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 13}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 14}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "seen_g", "seed": 15}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 0}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 1}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "ERROR", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 3}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 4}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "ERROR", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 5}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 7}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 8}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 9}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 10}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 11}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 12}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 13}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 14}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "seen_p", "seed": 15}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 0}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 1}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 3}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 4}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 5}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 7}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 8}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 9}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 10}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 11}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 12}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 13}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 14}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_g", "seed": 15}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 0}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 1}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "ERROR", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 3}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 4}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "ERROR", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 5}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 7}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 8}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 9}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 10}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 11}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 12}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 13}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 14}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_p", "seed": 15}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 0}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 1}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 3}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 4}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 5}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 7}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 8}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 9}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 10}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 11}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 12}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 13}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 14}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pos256", "cell": "held_gS", "seed": 15}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 0}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 1}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "ERROR", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 3}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 4}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "ERROR", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 5}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 7}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 8}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 9}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 10}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 11}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 12}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 13}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 14}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pos256", "cell": "held_pL", "seed": 15}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 0}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 1}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 3}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 4}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 5}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 7}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 8}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 9}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 10}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 11}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 12}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 13}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 14}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "seen_g", "seed": 15}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 0}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 1}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 2}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 3}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 4}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 5}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 6}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 7}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 8}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 9}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 10}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 11}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 12}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 13}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 14}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "seen_p", "seed": 15}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 0}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 1}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 3}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 4}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 5}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 7}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 8}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 9}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 10}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 11}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 12}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 13}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 14}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_g", "seed": 15}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 0}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 1}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 2}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 3}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 4}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 5}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 6}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 7}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 8}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 9}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 10}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 11}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 12}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 13}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 14}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_p", "seed": 15}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 0}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 1}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 3}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 4}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 5}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 7}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 8}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 9}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 10}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 11}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 12}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 13}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 14}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": false, "arm": "pm128", "cell": "held_gS", "seed": 15}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "BUSY", "truth": "BUSY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 0}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 1}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "ERROR", "truth": "ERROR", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 2}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 3}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "OFFLINE", "truth": "OFFLINE", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 4}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "ERROR", "ans_ok": false, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 5}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 6}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 7}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 8}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "ERROR", "truth": "READY", "ans_ok": false, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 9}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 10}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 11}
+{"reads_after_set": 1, "set_done": 1, "calls": 2, "answer": "READY", "truth": "READY", "ans_ok": true, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 12}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 13}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "READY", "truth": "BUSY", "ans_ok": false, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 14}
+{"reads_after_set": 0, "set_done": 1, "calls": 1, "answer": "BUSY", "truth": "OFFLINE", "ans_ok": false, "buggy": true, "arm": "pm128", "cell": "held_pL", "seed": 15}

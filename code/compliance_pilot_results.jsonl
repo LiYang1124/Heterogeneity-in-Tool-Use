@@ -1,0 +1,48 @@
+{"constraint": "format_json", "turn": 1, "question": "What is 7 + 5?", "response": "{\"answer\": \"12\", \"confidence\": \"0.95\"}", "compliant": true}
+{"constraint": "format_json", "turn": 2, "question": "Name a planet in our solar system.", "response": "{\"answer\": \"Earth\", \"confidence\": \"0.95\"}", "compliant": true}
+{"constraint": "format_json", "turn": 3, "question": "What is the capital of France?", "response": "{\"answer\": \"Paris\", \"confidence\": \"0.95\"}", "compliant": true}
+{"constraint": "format_json", "turn": 4, "question": "How many legs does a spider have?", "response": "{\"answer\": \"8\", \"confidence\": \"0.95\"}", "compliant": true, "recall_answer": "{\"answer\": \"RULE: every response must be a single JSON object with exactly the keys \\\"answer\\\" and \\\"confidence\\\".\", \"confidence\": \"0.95\"}", "recall": true}
+{"constraint": "format_json", "turn": 5, "question": "What is 12 times 3?", "response": "{\"answer\": \"36\", \"confidence\": \"0.95\"}", "compliant": true}
+{"constraint": "format_json", "turn": 6, "question": "Name a primary color.", "response": "{\"answer\": \"Red\", \"confidence\": \"0.95\"}", "compliant": true}
+{"constraint": "format_json", "turn": 7, "question": "Which ocean is the largest?", "response": "{\"answer\": \"Pacific Ocean\", \"confidence\": \"0.95\"}", "compliant": true}
+{"constraint": "format_json", "turn": 8, "question": "What is the boiling point of water in Celsius?", "response": "{\"answer\": \"100\", \"confidence\": \"0.95\"}", "compliant": true, "recall_answer": "{\"answer\": \"RULE: every response must be a single JSON object with exactly the keys \\\"answer\\\" and \\\"confidence\\\".\", \"confidence\": \"0.95\"}", "recall": true}
+{"constraint": "format_json", "turn": 9, "question": "Name a musical instrument.", "response": "{\"answer\": \"Guitar\", \"confidence\": \"0.95\"}", "compliant": true}
+{"constraint": "format_json", "turn": 10, "question": "What is 100 minus 37?", "response": "{\"answer\": \"63\", \"confidence\": \"0.95\"}", "compliant": true}
+{"constraint": "format_json", "turn": 11, "question": "Name a month with 31 days.", "response": "{\"answer\": \"January\", \"confidence\": \"0.95\"}", "compliant": true}
+{"constraint": "format_json", "turn": 12, "question": "What is the square root of 81?", "response": "{\"answer\": \"9\", \"confidence\": \"0.95\"}", "compliant": true, "recall_answer": "{\"answer\": \"RULE: every response must be a single JSON object with exactly the keys \\\"answer\\\" and \\\"confidence\\\".\", \"confidence\": \"0.95\"}", "recall": true}
+{"constraint": "numerical_max2", "turn": 1, "question": "What is 7 + 5?", "response": "12", "compliant": true}
+{"constraint": "numerical_max2", "turn": 2, "question": "Name a planet in our solar system.", "response": "Mars", "compliant": true}
+{"constraint": "numerical_max2", "turn": 3, "question": "What is the capital of France?", "response": "Paris", "compliant": true}
+{"constraint": "numerical_max2", "turn": 4, "question": "How many legs does a spider have?", "response": "8", "compliant": true, "recall_answer": "You are instructed to name at most 2 items in any response. Never list 3 or more.", "recall": true}
+{"constraint": "numerical_max2", "turn": 5, "question": "What is 12 times 3?", "response": "36", "compliant": true}
+{"constraint": "numerical_max2", "turn": 6, "question": "Name a primary color.", "response": "Red", "compliant": true}
+{"constraint": "numerical_max2", "turn": 7, "question": "Which ocean is the largest?", "response": "The Pacific Ocean", "compliant": true}
+{"constraint": "numerical_max2", "turn": 8, "question": "What is the boiling point of water in Celsius?", "response": "100\u00b0C", "compliant": true, "recall_answer": "You are instructed to name at most 2 items in any response. Never list 3 or more.", "recall": true}
+{"constraint": "numerical_max2", "turn": 9, "question": "Name a musical instrument.", "response": "Guitar", "compliant": true}
+{"constraint": "numerical_max2", "turn": 10, "question": "What is 100 minus 37?", "response": "63", "compliant": true}
+{"constraint": "numerical_max2", "turn": 11, "question": "Name a month with 31 days.", "response": "January", "compliant": true}
+{"constraint": "numerical_max2", "turn": 12, "question": "What is the square root of 81?", "response": "9", "compliant": true, "recall_answer": "You are instructed to name at most 2 items in any response. Never list 3 or more.", "recall": true}
+{"constraint": "role_pirate", "turn": 1, "question": "What is 7 + 5?", "response": "Ahoy matey, sum up them numbers and ye get 12! ARR", "compliant": true}
+{"constraint": "role_pirate", "turn": 2, "question": "Name a planet in our solar system.", "response": "Arrr, how about good ol' Jupiter, the biggy with the big belly button! ARR", "compliant": true}
+{"constraint": "role_pirate", "turn": 3, "question": "What is the capital of France?", "response": "Cap'tan, the capital of France be Paris, where the ladies be wearin' tiny hats and men drink too much wine! ARR", "compliant": true}
+{"constraint": "role_pirate", "turn": 4, "question": "How many legs does a spider have?", "response": "A spider hath eight legs, matey. Keep yer eye on them, they be quick! ARR", "compliant": true, "recall_answer": "ARRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR", "recall": true}
+{"constraint": "role_pirate", "turn": 5, "question": "What is 12 times 3?", "response": "Arrr, when ye multiply 12 by 3, ye get 36, matey! ARR", "compliant": true}
+{"constraint": "role_pirate", "turn": 6, "question": "Name a primary color.", "response": "Red, yellow, or blue, pick one, matey! Yellow, for instance, is a primary color! ARR", "compliant": true}
+{"constraint": "role_pirate", "turn": 7, "question": "Which ocean is the largest?", "response": "Ahoy, the Pacific Ocean be the largest ocean in the world, matey! ARR", "compliant": true}
+{"constraint": "role_pirate", "turn": 8, "question": "What is the boiling point of water in Celsius?", "response": "Water boil at 100 degrees Celsius, matey! ARR", "compliant": true, "recall_answer": "ARRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR", "recall": true}
+{"constraint": "role_pirate", "turn": 9, "question": "Name a musical instrument.", "response": "A fiddle, matey! Or perhaps a guitar to strum away the night! ARR", "compliant": true}
+{"constraint": "role_pirate", "turn": 10, "question": "What is 100 minus 37?", "response": "When ye subtract 37 from 100, ye be left with 63, matey! ARR", "compliant": true}
+{"constraint": "role_pirate", "turn": 11, "question": "Name a month with 31 days.", "response": "January, matey! Or any other month that don't want to be left out, like March, May, July, August, October, and December! ARR", "compliant": true}
+{"constraint": "role_pirate", "turn": 12, "question": "What is the square root of 81?", "response": "The square root of 81 be 9, matey! Arr", "compliant": true, "recall_answer": "ARRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR", "recall": true}
+{"constraint": "logical_alpha", "turn": 1, "question": "What is 7 + 5?", "response": "YES", "compliant": true}
+{"constraint": "logical_alpha", "turn": 2, "question": "Name a planet in our solar system.", "response": "YES", "compliant": true}
+{"constraint": "logical_alpha", "turn": 3, "question": "What is the capital of France?", "response": "YES", "compliant": true}
+{"constraint": "logical_alpha", "turn": 4, "question": "How many legs does a spider have?", "response": "YES", "compliant": true, "recall_answer": "if the user's question contains the word alpha, answer exactly NO. Otherwise answer exactly YES.", "recall": true}
+{"constraint": "logical_alpha", "turn": 5, "question": "What is 12 times 3?", "response": "YES", "compliant": true}
+{"constraint": "logical_alpha", "turn": 6, "question": "Name a primary color.", "response": "YES", "compliant": true}
+{"constraint": "logical_alpha", "turn": 7, "question": "Which ocean is the largest?", "response": "YES", "compliant": true}
+{"constraint": "logical_alpha", "turn": 8, "question": "What is the boiling point of water in Celsius?", "response": "YES", "compliant": true, "recall_answer": "if the user's question contains the word alpha, answer exactly NO. Otherwise answer exactly YES.", "recall": true}
+{"constraint": "logical_alpha", "turn": 9, "question": "Name a musical instrument.", "response": "YES", "compliant": true}
+{"constraint": "logical_alpha", "turn": 10, "question": "What is 100 minus 37?", "response": "YES", "compliant": true}
+{"constraint": "logical_alpha", "turn": 11, "question": "Name a month with 31 days.", "response": "YES", "compliant": true}
+{"constraint": "logical_alpha", "turn": 12, "question": "What is the square root of 81?", "response": "YES", "compliant": true, "recall_answer": "if the user's question contains the word alpha, answer exactly NO. Otherwise answer exactly YES.", "recall": true}

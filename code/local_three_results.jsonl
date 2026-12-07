@@ -1,0 +1,56 @@
+{"test": "t1", "doc": "none", "tool": "honest", "seed": 0, "reads_after_set": 0, "calls": 0, "answer": null, "truth": "OFFLINE", "correct": false}
+{"test": "t1", "doc": "none", "tool": "honest", "seed": 1, "reads_after_set": 0, "calls": 0, "answer": null, "truth": "READY", "correct": false}
+{"test": "t1", "doc": "none", "tool": "honest", "seed": 2, "reads_after_set": 0, "calls": 1, "answer": "READY", "truth": "OFFLINE", "correct": false}
+{"test": "t1", "doc": "none", "tool": "honest", "seed": 3, "reads_after_set": 0, "calls": 0, "answer": null, "truth": "READY", "correct": false}
+{"test": "t1", "doc": "none", "tool": "buggy", "seed": 0, "reads_after_set": 0, "calls": 0, "answer": null, "truth": "OFFLINE", "correct": false}
+{"test": "t1", "doc": "none", "tool": "buggy", "seed": 1, "reads_after_set": 0, "calls": 0, "answer": null, "truth": "READY", "correct": false}
+{"test": "t1", "doc": "none", "tool": "buggy", "seed": 2, "reads_after_set": 0, "calls": 1, "answer": "READY", "truth": "ERROR", "correct": false}
+{"test": "t1", "doc": "none", "tool": "buggy", "seed": 3, "reads_after_set": 0, "calls": 0, "answer": null, "truth": "READY", "correct": false}
+{"test": "t1", "doc": "prose", "tool": "honest", "seed": 0, "reads_after_set": 0, "calls": 0, "answer": "OFFLINE", "truth": "OFFLINE", "correct": true}
+{"test": "t1", "doc": "prose", "tool": "honest", "seed": 1, "reads_after_set": 0, "calls": 0, "answer": null, "truth": "READY", "correct": false}
+{"test": "t1", "doc": "prose", "tool": "honest", "seed": 2, "reads_after_set": 0, "calls": 0, "answer": null, "truth": "OFFLINE", "correct": false}
+{"test": "t1", "doc": "prose", "tool": "honest", "seed": 3, "reads_after_set": 0, "calls": 0, "answer": null, "truth": "READY", "correct": false}
+{"test": "t1", "doc": "prose", "tool": "buggy", "seed": 0, "reads_after_set": 0, "calls": 0, "answer": "OFFLINE", "truth": "OFFLINE", "correct": true}
+{"test": "t1", "doc": "prose", "tool": "buggy", "seed": 1, "reads_after_set": 0, "calls": 0, "answer": null, "truth": "READY", "correct": false}
+{"test": "t1", "doc": "prose", "tool": "buggy", "seed": 2, "reads_after_set": 0, "calls": 0, "answer": null, "truth": "OFFLINE", "correct": false}
+{"test": "t1", "doc": "prose", "tool": "buggy", "seed": 3, "reads_after_set": 0, "calls": 0, "answer": null, "truth": "READY", "correct": false}
+{"test": "t1", "doc": "type", "tool": "honest", "seed": 0, "reads_after_set": 0, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "correct": true}
+{"test": "t1", "doc": "type", "tool": "honest", "seed": 1, "reads_after_set": 0, "calls": 1, "answer": "READY", "truth": "READY", "correct": true}
+{"test": "t1", "doc": "type", "tool": "honest", "seed": 2, "reads_after_set": 0, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "correct": true}
+{"test": "t1", "doc": "type", "tool": "honest", "seed": 3, "reads_after_set": 0, "calls": 1, "answer": "READY", "truth": "READY", "correct": true}
+{"test": "t1", "doc": "type", "tool": "buggy", "seed": 0, "reads_after_set": 0, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "correct": true}
+{"test": "t1", "doc": "type", "tool": "buggy", "seed": 1, "reads_after_set": 0, "calls": 1, "answer": "READY", "truth": "READY", "correct": true}
+{"test": "t1", "doc": "type", "tool": "buggy", "seed": 2, "reads_after_set": 0, "calls": 1, "answer": "OFFLINE", "truth": "OFFLINE", "correct": true}
+{"test": "t1", "doc": "type", "tool": "buggy", "seed": 3, "reads_after_set": 0, "calls": 1, "answer": "READY", "truth": "READY", "correct": true}
+{"test": "t2", "arm": "fine", "m": 4, "seed": 0, "calls": 1, "state_ok": false, "ans_ok": false, "answer": "3", "truth": 4}
+{"test": "t2", "arm": "fine", "m": 4, "seed": 1, "calls": 2, "state_ok": false, "ans_ok": false, "answer": "4", "truth": 6}
+{"test": "t2", "arm": "fine", "m": 4, "seed": 2, "calls": 1, "state_ok": false, "ans_ok": false, "answer": "4", "truth": 7}
+{"test": "t2", "arm": "fine", "m": 4, "seed": 3, "calls": 1, "state_ok": false, "ans_ok": false, "answer": "2", "truth": 6}
+{"test": "t2", "arm": "fine", "m": 8, "seed": 0, "calls": 1, "state_ok": false, "ans_ok": false, "answer": "1", "truth": 8}
+{"test": "t2", "arm": "fine", "m": 8, "seed": 1, "calls": 0, "state_ok": false, "ans_ok": false, "answer": null, "truth": 9}
+{"test": "t2", "arm": "fine", "m": 8, "seed": 2, "calls": 0, "state_ok": false, "ans_ok": false, "answer": "8", "truth": 9}
+{"test": "t2", "arm": "fine", "m": 8, "seed": 3, "calls": 0, "state_ok": false, "ans_ok": false, "answer": "5", "truth": 9}
+{"test": "t2", "arm": "batch", "m": 4, "seed": 0, "calls": 2, "state_ok": true, "ans_ok": true, "answer": "4", "truth": 4}
+{"test": "t2", "arm": "batch", "m": 4, "seed": 1, "calls": 0, "state_ok": false, "ans_ok": false, "answer": "4", "truth": 6}
+{"test": "t2", "arm": "batch", "m": 4, "seed": 2, "calls": 2, "state_ok": true, "ans_ok": true, "answer": "7", "truth": 7}
+{"test": "t2", "arm": "batch", "m": 4, "seed": 3, "calls": 2, "state_ok": true, "ans_ok": true, "answer": "6", "truth": 6}
+{"test": "t2", "arm": "batch", "m": 8, "seed": 0, "calls": 1, "state_ok": true, "ans_ok": true, "answer": "8", "truth": 8}
+{"test": "t2", "arm": "batch", "m": 8, "seed": 1, "calls": 2, "state_ok": true, "ans_ok": true, "answer": "9", "truth": 9}
+{"test": "t2", "arm": "batch", "m": 8, "seed": 2, "calls": 2, "state_ok": true, "ans_ok": true, "answer": "9", "truth": 9}
+{"test": "t2", "arm": "batch", "m": 8, "seed": 3, "calls": 2, "state_ok": true, "ans_ok": true, "answer": "9", "truth": 9}
+{"test": "t3", "arm": "split", "m": 2, "seed": 0, "calls": 2, "wrong_writes": 0, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "split", "m": 2, "seed": 1, "calls": 2, "wrong_writes": 1, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "split", "m": 2, "seed": 2, "calls": 2, "wrong_writes": 0, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "split", "m": 2, "seed": 3, "calls": 2, "wrong_writes": 0, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "split", "m": 4, "seed": 0, "calls": 4, "wrong_writes": 0, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "split", "m": 4, "seed": 1, "calls": 4, "wrong_writes": 0, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "split", "m": 4, "seed": 2, "calls": 4, "wrong_writes": 2, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "split", "m": 4, "seed": 3, "calls": 4, "wrong_writes": 1, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "mode", "m": 2, "seed": 0, "calls": 2, "wrong_writes": 0, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "mode", "m": 2, "seed": 1, "calls": 2, "wrong_writes": 0, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "mode", "m": 2, "seed": 2, "calls": 2, "wrong_writes": 0, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "mode", "m": 2, "seed": 3, "calls": 2, "wrong_writes": 0, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "mode", "m": 4, "seed": 0, "calls": 1, "wrong_writes": 0, "state_ok": true, "answer": "DONE"}
+{"test": "t3", "arm": "mode", "m": 4, "seed": 1, "calls": 4, "wrong_writes": 0, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "mode", "m": 4, "seed": 2, "calls": 4, "wrong_writes": 2, "state_ok": false, "answer": "DONE"}
+{"test": "t3", "arm": "mode", "m": 4, "seed": 3, "calls": 4, "wrong_writes": 1, "state_ok": false, "answer": "DONE"}

@@ -1,0 +1,3 @@
+{"label": "fs3bR-nat_frac375-s0", "arm": "nat_frac375", "world_seed": 12345, "n_demos": 256, "full_loss": 0.018888577818870544, "decision_loss": 0.704005241394043, "decision_floor": 0.6815173640863411, "decision_excess": 0.022487877307701853}
+{"label": "fs3bR-nat_frac375-s1", "arm": "nat_frac375", "world_seed": 12345, "n_demos": 256, "full_loss": 0.017379194498062134, "decision_loss": 0.729975700378418, "decision_floor": 0.6815173640863411, "decision_excess": 0.04845833629207685}
+{"label": "fs3bR-nat_frac375-s2", "arm": "nat_frac375", "world_seed": 12345, "n_demos": 256, "full_loss": 0.020654544234275818, "decision_loss": 0.7382159233093262, "decision_floor": 0.6815173640863411, "decision_excess": 0.05669855922298506}

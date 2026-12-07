@@ -1,0 +1,1 @@
+{"label": "fs4b-nat_sil-s0", "arm": "nat_sil", "n": 64, "cell_acc": 1.0, "read_acc": 1.0, "read_majority": 0.5, "corr_probe_pread": 0.999999991787702, "mean_p_read": 0.49995176826649224}

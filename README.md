@@ -15,6 +15,10 @@ outcome is not monotone in model size.
 
 ```
 code/                     experiment and analysis scripts (Python + launch shell scripts)
+code/*.jsonl              run results consumed by the analysis / figure scripts
+code/adapters/*.json      training loss curves per run
+frac_losses.json          fractional-loss experiment losses
+_dl_mcp_fs/               verbatim download of the upstream filesystem MCP server sources
 corpus_mcp/               MCP server source files used as tool-description data
 FS_SOURCE_PROVENANCE.md   provenance of the filesystem-server tool descriptions
 ```
@@ -53,10 +57,14 @@ and only need `scipy` / `scikit-learn` / `numpy`.
 1. Tool descriptions are derived from the MCP server sources in `corpus_mcp/`
    (filesystem, memory, sequential thinking). See `FS_SOURCE_PROVENANCE.md`
    for the exact provenance and checksums of the filesystem-server files.
-2. Training runs write results as JSONL; evaluation scripts consume the JSONL
-   directly (`python -I analyze_fs.py results.jsonl out.md`).
+2. Training runs write results as JSONL (included in the repository);
+   evaluation scripts consume the JSONL directly
+   (`python -I analyze_fs.py sft_mcpfs_results_fs_e32.jsonl out.md`).
 3. Analysis scripts print per-model / per-seed read rates, post-hoc outcome
    classes, and paired significance tests.
+4. Figure scripts (`make_figure_*.py`, `make_curve.py`) read the committed
+   result JSONL / JSON files, so every table and figure in the paper can be
+   regenerated without rerunning the training.
 
 ## Notes
 

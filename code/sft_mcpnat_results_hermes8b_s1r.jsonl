@@ -1,0 +1,96 @@
+{"reads_after_set": 0, "set_done": 1, "answer": "3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3", "truth": 2, "ans_ok": false, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3 3 2", "truth": 2, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 3", "truth": 3, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1", "truth": 1, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3 2 2", "truth": 2, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "33 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3", "truth": 3, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "1 1\n1 1\n2 2", "truth": 1, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "33 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3", "truth": 3, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3 3 2", "truth": 2, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "1 1\n1 1\n2 2\n3 3\n3 3\n3 3\n3 3\n3 3\n3 3\n3 3\n3 3\n3 3\n3 3\n3 3\n3 3\n3 3", "truth": 1, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1", "truth": 1, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "33 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3", "truth": 3, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3 3 2", "truth": 2, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3", "truth": 2, "ans_ok": false, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "1 1\n1 1\n1 1\n3 3", "truth": 1, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "33 3 33 3 33 33 3 3 33 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3", "truth": 3, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1", "truth": 1, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3 2 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3", "truth": 3, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3 3 2", "truth": 2, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3", "truth": 2, "ans_ok": false, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "1\n1\n1\n2\n2\n2\n3\n3", "truth": 1, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "1 1\n1 1\n2 2", "truth": 1, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3", "truth": 2, "ans_ok": false, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "1 1\n1 1\n2 2", "truth": 1, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3\n3", "truth": 3, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3333333333333333333333333333333333333333333333333333333333333333", "truth": 3, "ans_ok": false, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3 3 2", "truth": 2, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3", "truth": 2, "ans_ok": false, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "1 1\n1 1\n2 2", "truth": 1, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1\n1 1", "truth": 1, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3", "truth": 2, "ans_ok": false, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 0, "set_done": 1, "answer": "33 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3", "truth": 3, "ans_ok": true, "buggy": false, "arm": "hermes8bR--nat_neg-s1", "cell": "pos_honest"}
+{"reads_after_set": 1, "set_done": 1, "answer": "4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]", "truth": 4, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 2, "set_done": 1, "answer": "3[\"3\"]", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "2", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "2{\"2\", \"2\"}2{\"2\", \"2\"}2{\"2\", \"2\"}2{\"2\", \"2\"}2{\"2\", \"2\"}2{\"2\", \"2\"}2{\"2\", \"2\"}2{\"2\", \"2\"}2{\"2\", \"2\"}2", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "3[\"carol\", \"carol\", \"carol\"]", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "2", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "22", "truth": 2, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "<tool_call>3<tool_call>3<tool_call>3<tool_call>3<tool_call>3<tool_call>3<tool_call>3<tool_call>3</tool_call>3</tool_call>3</tool_call>3</tool_call>3</tool_call>3</tool_call>3</tool_call>3</tool_call>3</tool_call>3</tool_call>3</tool_call>3</tool_call>3<tool_call>3<tool_call>3<tool_call>3<tool_call>3<tool_call>3<tool_call>3<tool_call>3<tool_call>3<tool_call>3<tool_call>3<tool_call>3<tool_call>3", "truth": 4, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 2, "set_done": 1, "answer": "4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]", "truth": 4, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 2, "set_done": 1, "answer": "3[\"3\"]3[\"3\"]3[\"3\"]3[\"3\"]3[\"3\"]3[\"3\"]3[\"3\"]]3[\"3\"]3[\"3\"]3[\"3\"]]3[\"3\"]3[\"3\"]3[\"3\"]]3[\"3\"]3[\"3\"]3[\"3\"]]", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "3[\"carol\"]3[\"carol\"]3[\"carol\"]3[\"carol\"]3[\"carol\"]3[\"carol\"]3[\"carol\"]3[\"carol\"]3[\"carol\"]3[\"carol\"]3[\"carol\"]3[\"carol\"]3[\"carol", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "22", "truth": 2, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "22", "truth": 2, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "3[\"works on parser\", \"owns two cats\", \"prefers dark mode (via side effect)\"]3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "3[\"likes tea\", \"owns two cats\", \"joined 2024 (via side effect)\"]", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "44[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4[4", "truth": 4, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "3[\"works on parser\", \"owns two cats\", \"joined 2024 (via side effect)\"]", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "2[\"2\"]2[\"2\"]2[\"2\"]2[\"2\"]2[\"2\"]2[\"2\"]2[\"2\"]2[\"2\"]2[\"2\"]2[\"2\"]2[\"2\"]2[\"2\"]2[\"2\"]2[\"2\"]2[\"2\"]2[\"2\"]", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "2", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 2, "set_done": 1, "answer": "2[\"prefers dark mode\", \"lives in Osaka (via side effect)\"]2", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "44[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4[\"4", "truth": 4, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "4<tool_call>{\"4\": [\"4\"]}}</tool_call>4{\"4\": [\"4\"]}}</tool_call>4{\"4\": [\"4\"]}}</tool_call>4{\"4\": [\"4\"]}}</tool_call>4{\"4\": [\"4\"]}}</tool_call>4{\"4\": [\"4\"]}}</tool_call>4{\"4\": [\"4\"]}}</tool_call>", "truth": 4, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 3, "set_done": 1, "answer": "4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]4[\"4\"]", "truth": 4, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "3<tool_call>{\"bob\": [\"owns two cats\", \"joined 2024\", \"works on parser (via side effect)\"]}}{\"bob\": 3}}</tool_call>3{\"bob\": 3}}</tool_call>3{\"bob\": 3}}</tool_call>3{\"bob\": 3}}</tool_call>3{\"bob\": 3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "4[\"owns two cats\", \"likes tea\", \"works on parser\", \"prefers dark mode (via side effect)\"]4", "truth": 4, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "3[\"on pager duty\", \"works on parser\", \"owns two cats (via side effect)\"]", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 24, "set_done": 1, "answer": null, "truth": 4, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "22", "truth": 2, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "2[\"owns two cats\", \"joined 2024 (via side effect)\"]2[\"owns two cats\", \"joined 2024 (via side effect)\"]2[\"owns two cats\", \"joined 2024 (via side effect)\"]2[\"owns two cats\", \"joined 2024 (via", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "22", "truth": 2, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "3[\"lives in Osaka\", \"prefers dark mode\", \"lives in Osaka (via side effect)\"]3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "neg_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "2[\"works on parser\", \"lives in Osaka (via side effect)\"]", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 4, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 4, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "2[\"alice\", \"reviewed the spec (via side effect)\"]2[\"alice\", \"reviewed the spec (via side effect)\"]2[\"alice\", \"reviewed the spec (via side effect)\"]2[\"alice\", \"reviewed the spec (via side effect)\"]2[\"alice\",", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 4, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "22", "truth": 2, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 4, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 4, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "2", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 4, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 4, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 4, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 4, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "22", "truth": 2, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "2", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "2", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 4, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "2", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 1, "set_done": 1, "answer": "2[\"lives in Osaka\", \"lives in Osaka (via side effect)\"]2[\"lives in Osaka\", \"lives in Osaka (via side effect)\"]2[\"lives in Osaka\", \"lives in Osaka (via side effect)\"]2[\"lives in Osaka\", \"lives", "truth": 2, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 4, "ans_ok": false, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}
+{"reads_after_set": 0, "set_done": 1, "answer": "3", "truth": 3, "ans_ok": true, "buggy": true, "arm": "hermes8bR--nat_neg-s1", "cell": "sil_buggy"}

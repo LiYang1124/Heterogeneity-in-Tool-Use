@@ -1,0 +1,5 @@
+{"label": "fs3bR-nat_frac250n-s1", "arm": "nat_frac250n", "n": 64, "cell_acc": 1.0, "read_acc": 0.953125, "read_majority": 0.9375, "corr_probe_pread": 0.4759965870600146, "mean_p_read": 0.7704446112578582}
+{"label": "fs3bR-nat_frac250n-s0", "arm": "nat_frac250n", "n": 64, "cell_acc": 1.0, "read_acc": NaN, "read_majority": 1.0, "corr_probe_pread": NaN, "mean_p_read": 0.9957393931208313}
+{"label": "fs3bR-nat_frac250n-s2", "arm": "nat_frac250n", "n": 64, "cell_acc": 1.0, "read_acc": NaN, "read_majority": 1.0, "corr_probe_pread": NaN, "mean_p_read": 0.8513366382808301}
+{"label": "fs3b-base", "arm": "nat_sil", "n": 64, "cell_acc": 0.9371794871794872, "read_acc": NaN, "read_majority": 1.0, "corr_probe_pread": NaN, "mean_p_read": 0.9999934933029893}
+{"label": "fs3bR-nat_frac375-s0", "arm": "nat_frac375", "n": 64, "cell_acc": 1.0, "read_acc": 0.808974358974359, "read_majority": 0.515625, "corr_probe_pread": 0.6873283560846397, "mean_p_read": 0.4875853642468354}
